@@ -1,0 +1,133 @@
+TECHNOVA SOLUTIONS — EMPLOYEE HANDBOOK 2024
+============================================
+
+SECTION 1: COMPANY OVERVIEW
+-----------------------------
+TechNova Solutions was founded in 2015 by Arjun Mehta and Priya Sharma in Bangalore, India.
+The company specializes in AI-driven SaaS products for small and medium enterprises.
+TechNova currently employs 320 people across offices in Bangalore, Mumbai, and Hyderabad.
+Our mission is: "Empowering businesses through intelligent automation."
+TechNova's core values are Innovation, Integrity, Inclusion, and Impact.
+The company fiscal year runs from April 1 to March 31.
+
+SECTION 2: WORKING HOURS AND ATTENDANCE
+-----------------------------------------
+Standard working hours at TechNova are 9:30 AM to 6:30 PM, Monday to Friday.
+The work week is 5 days, totalling 45 hours per week.
+Employees are allowed flexible start times between 8:00 AM and 11:00 AM, provided they complete 9 hours per day.
+A 30-minute lunch break is mandatory and not counted in working hours.
+Attendance is recorded through the biometric system at all office entrances.
+Employees who are late more than 3 times in a month will receive a written warning.
+Remote work is permitted up to 2 days per week for employees who have completed their probation period.
+Full remote work requires approval from the department head and HR.
+
+SECTION 3: LEAVE POLICY
+-------------------------
+TechNova provides the following annual leave entitlements:
+- Earned Leave (EL): 18 days per year, accrued at 1.5 days per month.
+- Sick Leave (SL): 12 days per year, non-encashable.
+- Casual Leave (CL): 6 days per year, cannot be carried forward.
+- Maternity Leave: 26 weeks (as per the Maternity Benefit Act, 1961).
+- Paternity Leave: 10 working days, to be taken within 3 months of childbirth.
+- Bereavement Leave: 3 days for immediate family members (spouse, parents, children, siblings).
+- Marriage Leave: 5 days, applicable once during employment tenure.
+Unused Earned Leave can be carried forward up to a maximum of 45 days.
+Leave applications must be submitted at least 2 working days in advance via the HR portal.
+Emergency leaves must be informed to the reporting manager via phone or message on the same day.
+Leave without pay (LWP) is granted at the discretion of the department head.
+
+SECTION 4: SALARY AND COMPENSATION
+-------------------------------------
+Salaries are credited on the last working day of each month.
+TechNova follows a CTC (Cost to Company) structure that includes basic pay, HRA, special allowance, and PF contribution.
+Basic pay is 40% of CTC. HRA is 50% of basic pay for metro city employees and 40% for non-metro.
+Performance bonuses are paid twice a year: in October (mid-year) and April (annual).
+The annual increment cycle runs in April each year, based on performance review scores.
+Performance ratings range from 1 to 5. Employees rated 4 or above receive an increment of 12-18%.
+Employees rated 3 receive an increment of 7-11%. Employees rated below 3 receive no increment.
+All expense reimbursements must be submitted within 30 days of incurring the expense.
+Travel allowance for client visits is reimbursed at actuals with supporting receipts.
+TechNova contributes 12% of basic pay to the Employee Provident Fund (EPF).
+
+SECTION 5: HEALTH AND INSURANCE BENEFITS
+------------------------------------------
+TechNova provides group health insurance of Rs. 5,00,000 per employee per year.
+The health insurance policy covers the employee, spouse, up to 2 children, and dependent parents.
+Dental and vision care are not included in the group policy but employees may opt into a supplementary plan.
+A wellness allowance of Rs. 12,000 per year is provided to each employee for gym memberships or fitness activities.
+The Employee Assistance Program (EAP) offers free, confidential counselling sessions — up to 6 sessions per year.
+TechNova provides term life insurance of 3x annual CTC for all permanent employees.
+All insurance benefits begin after successful completion of the 3-month probation period.
+
+SECTION 6: PROBATION AND CONFIRMATION
+---------------------------------------
+All new hires join TechNova on a probation period of 3 months.
+During probation, employees are evaluated on technical skills, communication, teamwork, and adherence to policies.
+At the end of 3 months, the reporting manager submits a Probation Evaluation Form to HR.
+If performance is satisfactory, the employee is confirmed in their role via an official letter.
+If probation is extended, the employee is given specific improvement targets and re-evaluated after 6 weeks.
+During probation, the notice period for resignation is 2 weeks.
+Probationary employees are not eligible for leave encashment or performance bonuses.
+
+SECTION 7: PERFORMANCE REVIEW PROCESS
+----------------------------------------
+TechNova follows a bi-annual performance review cycle.
+Mid-year review takes place in September–October. Annual review takes place in March–April.
+Each employee sets OKRs (Objectives and Key Results) at the start of each review cycle in discussion with their manager.
+Self-evaluation forms must be submitted by the employee before the manager review meeting.
+Final ratings are calibrated in a department-level calibration meeting to ensure fairness.
+Employees who disagree with their rating may raise a formal appeal to the HR department within 7 working days.
+Continuous feedback is encouraged through monthly 1-on-1 meetings with the reporting manager.
+
+SECTION 8: CODE OF CONDUCT
+----------------------------
+All employees must maintain professional behaviour inside and outside the office when representing TechNova.
+Employees must treat colleagues, clients, and vendors with respect regardless of gender, religion, caste, or nationality.
+Use of mobile phones is permitted but must not disturb others in shared workspaces.
+Confidential business information must not be shared outside the company without written approval.
+Employees must not accept gifts worth more than Rs. 2,000 from clients or vendors without informing their manager.
+Any violation of the code of conduct may result in disciplinary action, including termination.
+TechNova has a zero-tolerance policy towards sexual harassment. All complaints are handled under the POSH Act, 2013.
+
+SECTION 9: RESIGNATION AND EXIT PROCESS
+-----------------------------------------
+The notice period for confirmed employees is 60 days (2 months).
+Notice period buy-out is allowed with prior approval from the department head and HR.
+Employees must submit a resignation letter via the HR portal or via email to their manager and HR.
+During the notice period, the employee is expected to complete all pending work and handover responsibilities.
+Full and Final Settlement (FnF) is processed within 45 working days of the last working day.
+FnF includes salary for days worked, encashment of earned leave balance (up to 45 days), and any reimbursements.
+Company assets (laptop, ID card, access cards) must be returned on the last working day.
+A no-dues certificate must be obtained from IT, Finance, Admin, and the reporting manager before exit.
+Exit interviews are conducted by HR to gather feedback about the employee's experience at TechNova.
+
+SECTION 10: LEARNING AND DEVELOPMENT
+---------------------------------------
+TechNova provides an annual learning budget of Rs. 25,000 per employee for courses, certifications, and conferences.
+Employees can access LinkedIn Learning and Coursera for free through the company's enterprise subscription.
+Internal Tech Talks are held every Friday from 4:00 PM to 5:00 PM where employees share knowledge.
+TechNova sponsors certifications like AWS, GCP, Azure, PMP, and Scrum Master for eligible employees.
+Sponsored certifications require the employee to stay with the company for at least 1 year post-completion.
+A mentorship program pairs junior employees with senior employees for 6-month guided learning journeys.
+New hires go through a 2-week onboarding program that covers tools, processes, culture, and product training.
+
+SECTION 11: IT AND DATA SECURITY POLICY
+-----------------------------------------
+All employees are issued a TechNova laptop which remains company property.
+Personal use of company laptops is discouraged. Installing unauthorized software is strictly prohibited.
+Employees must not connect company laptops to public Wi-Fi without using the company VPN.
+All data must be stored on company-approved cloud storage (Google Drive or internal servers). USB drives are not allowed.
+Passwords must be at least 12 characters long and changed every 90 days.
+Multi-Factor Authentication (MFA) is mandatory for all company accounts.
+Phishing or suspicious emails must be reported to the IT security team at security@technova.in immediately.
+Data breaches or suspected breaches must be escalated within 1 hour of discovery to the IT security team.
+
+SECTION 12: OFFICE FACILITIES
+--------------------------------
+TechNova offices provide free breakfast and lunch to all employees on working days.
+A recreation area with table tennis, foosball, and a relaxation zone is available in all offices.
+Parking is available at all office locations. Two-wheelers park free of charge; four-wheelers require a parking pass.
+The Bangalore office has a library with over 500 technical and management books available for borrowing.
+All offices are fully accessible for persons with disabilities.
+Nursing rooms are available for new mothers at all office locations.
+The office dress code is smart casual on regular days. Formals are expected during client meetings and presentations.
